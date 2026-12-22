@@ -1,0 +1,1 @@
+### hello, this is my data structures & algorithm practice repo. i am just practicing and storing my code here, not really intending to be the number 1, neither to master the craft, doing it just for fun.  
